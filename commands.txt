@@ -1,7 +1,16 @@
-  991  ls
-  992  cd Desktop
-  993  cd Fall_2025
-  994  cd 5000
-  997  git clone https://github.com/akshay17arun/5000-lab-1.2.git
-  998  ls
-  999  cd 5000-lab-1.2
+ 1010  l
+ 1011  ls
+ 1012  cd Public
+ 1013  ls
+ 1014  clear
+ 1015  cd
+ 1016  cd ~/Desktop
+ 1017  cd Fall_2025/5000/
+ 1018  ls
+ 1019  cd 5000-lab-1.2
+ 1020  clear
+ 1021  quarto render slides/slides.ipynb
+ 1022  git add -a
+ 1023  git add -A
+ 1024  git commit -m "components 1-7"
+ 1025  git push
