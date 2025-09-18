@@ -1,0 +1,108 @@
+---
+title: "simple_quarto_website"
+bibliography: reference.bib
+---
+
+This is a Quarto website.
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+
+# Introduction
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus luctus urna sed urna ultricies ac tempor dui sagittis.  
+
+---
+
+# Section 1: Two Columns + Bulleted List
+
+::: columns
+
+::: column
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus.
+:::
+
+::: column
+BULLETED LIST:
+
+- First item
+- Second item
+- Third item
+- Fourth item
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus.
+:::
+
+:::
+
+---
+
+# Section 2: Markdown Table
+
+Here is a sample markdown table:
+
+| Course     | Prof.          | Days|
+|------------|----------------|-----|
+| 5000       | James Hickman  | M   |
+| 5100       | Purna Gamage   | T   |
+| 6000       | Amit Arora     | W   |
+
+---
+
+# Section 3: Math
+
+The area of a circle is $A = \pi r^2$.  
+
+$$
+E = mc^2
+$$
+
+---
+
+# Section 4: Footnotes
+
+Here is a statement with a footnote[^1].  
+
+[^1]: This is the content of the footnote.
+
+---
+
+# Section 5: Quote
+
+> “The journey of a thousand miles begins with one step.” — Lao Tzu
+
+---
+
+# Section 6: Images
+
+![Puppy 1](images/puppy1.jpg)
+![Puppy 2](images/puppy2.jpg)
+
+---
+
+# Section 7: Video
+
+{{< video https://www.youtube.com/watch?v=x0STK_Wciuk >}}
+
+---
+
+# Section 8: Mermaid Diagram
+
+```{mermaid}
+graph LR
+    A[Input] --> B{Node 01}
+    B -->|01w11| C[Node 11]
+    B -->|01w12| D[Node 12]
+    C --> E[Output]
+    D --> E[Output]
+```
+
+---
+
+# Section 9: Citations
+
+Neural networks have been widely used in pattern recognition [@abdi1999neural].
+
+Labor markets have also been studied in online platforms [@dube2020monopsony].
+
+---

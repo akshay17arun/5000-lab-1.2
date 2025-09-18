@@ -1,0 +1,7 @@
+  991  ls
+  992  cd Desktop
+  993  cd Fall_2025
+  994  cd 5000
+  997  git clone https://github.com/akshay17arun/5000-lab-1.2.git
+  998  ls
+  999  cd 5000-lab-1.2

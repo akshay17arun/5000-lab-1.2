@@ -1,0 +1,16 @@
+  993  cd Fall_2025
+  994  cd 5000
+  995  git clone github.com/akshay17arun/5000-lab-1.2
+  996  git clone github.com/akshay17arun/5000-lab-1.2.git
+  997  git clone https://github.com/akshay17arun/5000-lab-1.2.git
+  998  ls
+  999  cd 5000-lab-1.2
+ 1000  ls -la > commands.txt
+ 1001  history > commands.txt
+ 1002  cd simple_quarto_website
+ 1003  rm styles.css
+ 1004  mkdir images
+ 1005  quarto convert about.qmd
+ 1006  ls
+ 1007  more reference.bib
+ 1008  more reference.bib
